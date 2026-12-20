@@ -77,8 +77,8 @@ alias brave-prox="brave-browser --proxy-server='socks5://localhost:1337'"
 
 #----------------------------------------------------------
 # run fastfetch on startup
-# neofetch
-figlet -f slant.flf Debian | lolcat && fastfetch -l none
+# figlet -f slant.flf Debian | lolcat && fastfetch
+fastfetch
 
 # initiate starship prompt when launching terminal
 # eval "$(starship init bash)"
@@ -137,7 +137,7 @@ export EDITOR=nvim
 export GOPATH=$HOME/go
 export PATH=${PATH}:$HOME/go/bin
 
-export TERM=xterm-256color
+# export TERM=xterm-256color
 export MANPAGER='nvim +Man!'
 
 #----------------------------------------------------------

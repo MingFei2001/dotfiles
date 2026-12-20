@@ -55,7 +55,7 @@ input {
         // off
         // natural-scroll
         // accel-speed 0.2
-        // accel-profile "flat"
+        accel-profile "flat"
         // scroll-method "no-scroll"
     }
 
@@ -169,6 +169,7 @@ environment {
   QT_IM_MODULES "wayland;"
   QT_IM_MODULE "fcitx"
   SDL_IM_MODULE "fcitx"
+  // env for QT theme
   QT_QPA_PLATFORMTHEME "qt6ct"
 }
 hotkey-overlay {
@@ -286,6 +287,7 @@ window-rule {
 // Apply compositor level blur on kitty background
 window-rule {
     match app-id="^kitty$"
+    match app-id="zen"
     background-effect {
         blur true // Set to false to disable
         // Optional: uncomment below for the cheaper X-ray blur
@@ -321,3 +323,5 @@ include "dms/outputs.kdl"
 include "dms/cursor.kdl"
 
 include "dms/windowrules.kdl"
+include "dms/input.kdl"
+include "dms/animations.kdl"

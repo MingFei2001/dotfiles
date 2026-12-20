@@ -7,32 +7,64 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "semantic_tokens": "combined",
-  "project_panel": {
-    "dock": "left"
+  "bottom_dock_layout": "contained",
+  "tabs": {
+    "file_icons": false,
+    "git_status": false
   },
+  "title_bar": {
+    "show_menus": false,
+    "show_branch_status_icon": true,
+    "show": "always"
+  },
+  "agent_servers": {
+    "github-copilot-cli": {
+      "default_config_options": {
+        "mode": "https://agentclientprotocol.com/protocol/session-modes#autopilot",
+        "reasoning_effort": "none",
+        "allow_all": "auto",
+        "model": "auto"
+      },
+      "type": "registry"
+    }
+  },
+  "icon_theme": {
+    "mode": "light",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "auto_update": true,
+  "show_edit_predictions": true,
+  "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "proxy": "",
+  "window_decorations": "server",
+  "edit_predictions": {
+    "copilot": {
+      "enable_next_edit_suggestions": true
+    },
+    "provider": "copilot"
+  },
+  "ui_font_weight": 600.0,
+  "ui_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_weight": 600.0,
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
   "outline_panel": {
-    "dock": "left"
-  },
-  "collaboration_panel": {
     "dock": "left"
   },
   "git_panel": {
     "dock": "left"
   },
-  "agent": {
-    "sidebar_side": "right",
-    "dock": "right",
-    "default_model": {
-      "provider": "copilot_chat",
-      "model": "gpt-4.1",
-      "enable_thinking": false
-    },
-    "favorite_models": [],
-    "model_parameters": []
+  "project_panel": {
+    "git_status_indicator": true,
+    "dock": "left"
   },
-  "buffer_font_family": "JetBrainsMono Nerd Font",
-  "ui_font_family": "JetBrainsMono Nerd Font",
   "session": {
     "trust_all_worktrees": true
   },
@@ -40,13 +72,12 @@
     "diagnostics": false,
     "metrics": false
   },
-  "icon_theme": "Zed (Default)",
   "vim_mode": true,
-  "ui_font_size": 12.0,
-  "buffer_font_size": 12.0,
+  "ui_font_size": 16,
+  "buffer_font_size": 16.0,
   "theme": {
     "mode": "dark",
-    "light": "One Light",
+    "light": "Catppuccin Latte",
     "dark": "Catppuccin Macchiato",
   },
 }
