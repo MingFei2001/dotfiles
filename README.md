@@ -2,13 +2,14 @@
 
 Personal cross-platform configuration files and theme assets, grouped by tool and category.
 
-![Niri Desktop](./niri-desktop.jpg)
+![Niri Desktop](./niri-desktop.png)
 
 **Primary desktop:** Niri + Dux Modular Shell (DMS) on Debian.
 
 ## Layout
 
 - `apps/` — desktop and application settings
+- `archive/` — retired assets kept for reference
 - `audio/` — audio presets
 - `cli/` — command-line tools, including Btop and Superfile (`spf`)
 - `nvim/` — Neovim configuration and plugin lockfile
